@@ -28,6 +28,11 @@
     },
     {
       "rel": "child",
+      "href": "./documentation/collection-v.0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
       "href": "./production/collection-v.0.1.json",
       "type": "application/json"
     },
